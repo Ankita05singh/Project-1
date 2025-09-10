@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+<style>
+    
+    body{
+        color: white;
+        font-style:oblique;
+        margin:0px;
+        padding:0px;
+        background:url("travel_HD.jpg");
+        background-size:cover;
+        background-repeat: no-repeat;
+        font-weight: 800;
+        font-size: 30px;
+       }
+       .left{
+        position: absolute;
+        top:9px;
+        left:5px;
+       
+
+       }
+       .left div{
+        position: absolute;
+        font-size:10px;
+       }
+       .left img{
+        height:35px;
+        width:35px;
+       }
+       .mid{
+       position: absolute;
+      bottom:650px;
+       right:10px;
+      
+       }
+       .right{
+        bottom:685px;
+        right:10px;
+       position: absolute;
+       font-size: 20px;
+       
+       }
+       .bg{
+        position: absolute;
+        height:60px;
+        width:1530px;
+       }
+       .bars li{
+        display:inline;
+        
+       }
+       .bars li a{
+        color:black;
+        font-weight: 800;
+        text-decoration: none;
+        font-size:20px;
+        padding:10px 20px;
+       }
+       .bars li a:hover,.bars li a:active{
+        color:whitesmoke;
+        text-decoration:underline;
+        }
+        .map img{
+            position: absolute;
+            height:450px;
+            width:250px;
+            left:900px;
+            top:150px;
+        }
+        .fill{
+            position: absolute;
+            border:12px solid white;
+            height:400px;
+            width:500px;
+            left:400px;
+            top:150px;
+            padding: 12px;;
+        }
+        .submit-btn {
+            position: absolute;
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+            padding: 12px;
+			border-radius:20px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            width:110px;
+            left:170px;
+            font-weight: bold;
+        }
+
+        .submit-btn:hover {
+            transform: scale(1.05);
+            background-color: #ccd9db;
+        }
+        .form-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 15px;
+        }
+
+        .form-group {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            position: absolute;
+			font-size: 18px;
+            left:20px;
+            color: white;
+		}
+        input[type="text"]{
+
+            color: black;
+            width: 150px;
+            height:30px;
+			padding: 5px;
+			border: 2px solid white;
+			border-radius:20px;
+			font-size: 15px;
+            background-color:transparent;
+            left:100px;
+        }
+        input[type="email"]{
+            color: black;
+            width: 150px;
+            height:30px;
+			padding: 5px;
+			border: 2px solid white;
+			border-radius:20px;
+			font-size: 15px;
+            background-color:transparent;
+        }
+        textarea{
+            color: black;
+            width: 450px;
+            height:60px;
+			padding: 5px;
+			border: 2px solid white;
+			border-radius:20px;
+			font-size: 15px;
+            background-color:transparent;
+        }
+        .fill h2 {
+            position: absolute;
+            margin-bottom: 20px;
+            color: white;
+            font-size: 30px;
+            left:20px;
+            font-weight:bolder;
+        }
+        .address{
+            position: absolute;
+            width:100px;
+            height:80px;
+            top:620px;
+            left:420px;
+
+        }
+        .address img{
+            position:absolute;
+            width:50px;
+            height:50px;
+            right:25px;
+            border: 3px solid black;
+            border-radius: 5px;
+        }
+        .address p{
+            position: absolute;
+            color: white;
+            font-size: 10px;
+            top:45px;
+        }
+        .call{
+            position: absolute;
+            width:100px;
+            height:100px;
+            top:620px;
+            left:620px;
+
+        }
+        .call img{
+            position:absolute;
+            width:50px;
+            height:50px;
+            right:25px;
+            border: 3px solid black;
+            border-radius: 5px;
+        }
+        .call p{
+            position: absolute;
+            color: white;
+            font-size: 10px;
+            top:45px;
+            left:12px;
+        }
+        .email{
+            position: absolute;
+            width:100px;
+            height:100px;
+            top:620px;
+            left:820px;
+        }
+        .email img{
+            position:absolute;
+            width:50px;
+            height:50px;
+            right:25px;
+            border: 3px solid black;
+            border-radius: 5px;
+        }
+        .email p{
+            position: absolute;
+            color: white;
+            font-size: 10px;
+            top:45px;
+            left:8px;
+        }
+        .web{
+            position: absolute;
+            width:100px;
+            height:100px;
+            top:620px;
+            left:1030px;
+        }
+        
+        .web img{
+            position:absolute;
+            width:50px;
+            height:50px;
+            right:25px;
+            border: 3px solid black;
+            border-radius: 5px;
+        }
+        .web p{
+            position: absolute;
+            color: white;
+            font-size: 10px;
+            top:45px;
+            left:22px;
+        }
+
+</style>
+<body>
+    <header class="header">
+        <div class="bg">
+
+        </div>
+        <div class="left">
+                  <img src="f.jpeg" alt="">
+                  <div>
+                    RouteToEarth
+                  </div>
+        </div>
+        <div class="mid">
+                 <ul class="bars">
+                    <li><a href="http://127.0.0.1:5500/project1/home.html" class="active">Home</a></li>
+                    <li><a href="#" class="active">About Us</a></li>
+                    <li><a href="#" class="active">Explore</a></li>
+                    <li><a href="http://127.0.0.1:5500/project1/Book.html" class="active">Book</a></li>
+                    <li><a href="http://127.0.0.1:5500/project1/Contact.html" class="active">Contact</a></li>
+                 </ul>
+        </div>
+        
+        </header>
+    <div class="fill">
+        <form>
+                <h2>Contact Us</h2>
+                <br><br><br>
+                
+    
+      <div class="form-row">
+        
+        <input type="text" placeholder="Full Name" required>
+        
+        <input type="email" placeholder="Email Address" required>
+        <br>
+      </div>
+      
+
+      <div class="form-row">
+        
+        <input type="text" placeholder="Subject" required>
+        <br>
+      </div>
+
+      <div class="form-row">
+        
+        <textarea placeholder="Your Message" required></textarea>
+        
+      </div>
+
+      <div class="form-row">
+        <button type="submit" class="submit-btn">Send</button>
+      </div>
+    </form>
+
+        </div>
+        <div class="map">
+            <img src="map.jpg" alt="map">
+        </div>
+
+        <div class="address">
+             <img src="add.jpeg" alt="add">
+             <p>B/N-1,62-B Sashi nagar varanasi</p>
+        </div>
+        <div class="call">
+             <img src="phone.jpeg" alt="add">
+             <p>+91-8090736452</p>
+        </div>
+        <div class="email">
+            <img src="mail.jpg" alt="mail">
+            <p>GoToRoute@gmail.com</p>
+      
+        </div>
+        <div class="web">
+            <img src="4.jpeg" alt="web">
+            <p>
+                <a href="http://127.0.0.1:5500/project1/home.html">Go to site</a>
+            </p>
+
+        </div>
+
+    
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<style>
+    body{
+        font-style:oblique;
+        color:white;
+        margin:0px;
+        padding:0px;
+        background:url('book.jpg');
+        background-size:cover;
+        background-repeat: no-repeat;
+        font-weight: 800;
+        font-size: 30px;
+    }
+     .left{
+        position: absolute;
+        top:9px;
+        left:5px;
+       
+
+       }
+       .left div{
+        position: absolute;
+        font-size:10px;
+       }
+       .left img{
+        height:35px;
+        width:35px;
+       }
+       .mid{
+       position: absolute;
+      bottom:650px;
+       right:10px;
+      
+       }
+       .right{
+        bottom:685px;
+        right:10px;
+       position: absolute;
+       font-size: 20px;
+       
+       }
+        .bg{
+        position: absolute;
+        height:60px;
+        width:1530px;
+       }
+       .bars li{
+        display:inline;
+        
+       }
+       .bars li a{
+        color:black;
+        font-weight: 800;
+        text-decoration: none;
+        font-size:20px;
+        padding:10px 20px;
+       }
+       .bars li a:hover,.bars li a:active{
+        color:whitesmoke;
+        text-decoration:underline;
+        }
+        div.container{
+            font-style: normal;
+            color: white;
+            position: absolute;
+            top:270px;
+            left:300px;
+            right:300px;
+            text-align:center;
+        }
+        div.container{
+            position: absolute;
+            left:80px;
+            height:200px;
+            width:600px;
+        }
+        .container p1{
+            font-size:50px;
+        }
+        .container p2{
+            font-size:20px;
+        }
+        .contain{
+            border:3px solid white;
+            position: absolute;
+            height:550px;
+            width:600px;
+            left:800px;
+            top:115px;
+        }
+        div.contain p1{
+           
+            position: absolute;
+            color:white;
+            left:30px;
+        }
+        div.contain form{
+            position: absolute;
+            color:white;
+            left:30px;
+            height:350px;
+            width:510px;
+            
+        }
+        label {
+            position: absolute;
+			font-size: 20px;
+            left:20px;
+		}
+		select {
+            color: black;
+			width: 500px;
+            height:40px;
+			padding: 5px;
+			border: 2px solid white;
+			border-radius:20px;
+			font-size: 20px;
+            font-style:oblique;
+            background-color:transparent;
+		}
+        input[type="datetime-local"]{
+            color: black;
+            width: 490px;
+            height:35px;
+			padding: 5px;
+			border: 2px solid white;
+			border-radius:20px;
+			font-size: 20px;
+            background-color:transparent;
+        }
+        input[type="number1"]{
+            display: inline;
+            color: black;
+            width: 200px;
+            height:35px;
+			padding: 5px;
+			border: 2px solid white;
+			border-radius:20px;
+			font-size: 20px;
+            background-color:transparent;
+        }
+        input[type="number2"]{
+            position: absolute;
+            display: inline-block;
+            color: black;
+            width: 200px;
+            height:35px;
+			padding: 5px;
+			border: 2px solid white;
+			border-radius:20px;
+			font-size: 20px;
+            background-color:transparent;
+            left:290px;
+            bottom:35px;
+        }
+        .submit-btn{
+            color: azure;
+            position: absolute;
+            display: inline-block;
+            width: 200px;
+            height:50px;
+			padding: 5px;
+			border: 2px solid white;
+			border-radius:20px;
+			font-size: 20px;
+            background-color:transparent;
+            left:150px;
+            font-style:oblique;
+            cursor: pointer;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+        .submit-btn:hover {
+            transform: scale(1.1);
+            background-color: #ccd9db;
+        }
+</style>
+<body>
+    <header class="header">
+        <div class="bg">
+
+        </div>
+        <div class="left">
+                  <img src="f.jpeg" alt="">
+                  <div>
+                    RouteToEarth
+                  </div>
+        </div>
+        <div class="mid">
+                 <ul class="bars">
+                    <li><a href="http://127.0.0.1:5500/project1/home.html" class="active">Home</a></li>
+                    <li><a href="#" class="active">About Us</a></li>
+                    <li><a href="#" class="active">Explore</a></li>
+                    <li><a href="http://127.0.0.1:5500/project1/Book.html" class="active">Book</a></li>
+                    <li><a href="http://127.0.0.1:5500/project1/Contact.html" class="active">Contact</a></li>
+                 </ul>
+        </div>
+
+        </header>
+
+
+        <div class="contain">
+            <br>
+            <p1>FIND YOUR TRIP</p1>
+            <br><br>
+        <form action="#">
+        <label for="From">From</label>
+        <br>
+        <select name="From" id="From">
+            <br>
+            <option value="New York">New York</option>
+            <option value="Darjling">Darjling</option>
+            <option value="Tokyo">Tokyo</option>
+            <option value="Chicago">Chicago</option>
+        </select>
+        <br>
+        <label for="To">To</label>
+        <br>
+        <select name="To" id="To">
+            <br>
+            <option value="Chicago">Chicago</option>
+            <option value="New York">New York</option>
+            <option value="Darjling">Darjling</option>
+            <option value="Tokyo">Tokyo</option>
+            
+        </select>
+        <br>
+        <label for="Date">Date</label>
+        <br>
+               <input type="datetime-local" 
+               id="Test_DatetimeLocal">
+        <br>
+        <label for="Adults">Adults</label><br>
+        <input type="number1" id="Adult" name="Adults">
+        <label for="Children">Children</label><br>
+        <input type="number2" id="Children" name="Children"><br>
+        
+        <input type="submit" class="submit-btn" value="Search Flight">
+        </form>
+        </div>
+    </div>
+    <div class="container">
+        <p1>THE TRIP OF YOUR DREAM</p1>
+        <br>
+        <br>
+        <p2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor et perspiciatis dolore ipsa quaerat veritatis laboriosam. Magnam minima aperiam quos, odio at mollitia esse. Cum.</p2>
+    </div>
+
+    
+</body>
+</html>
